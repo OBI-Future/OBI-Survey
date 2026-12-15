@@ -187,6 +187,7 @@ year={2026}
 |Yin Xu OBI Database|https://obid.ancientbooks.cn/|
 |Chinese Etymology|https://hanziyuan.net|
 |OBI AI Collaborative Platform|https://www.jgwlbq.org.cn/home|
+|HANING Oracle Archive & MCP (HANING 甲骨文资料库)|https://oracle.haning.me/ ([GitHub / MCP](https://github.com/Oxforce/haning-oracle-mcp))|
 |------------| --------------------------------------------------------------| 
 |__Museum Collection__|
 |故宫博物院|https://digicol.dpm.org.cn/list?category=18&dynasty=1265|
