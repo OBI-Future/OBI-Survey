@@ -19,6 +19,94 @@ This repository accompanies the survey *Oracle Bone Inscriptions Information Pro
 
 ---
 ## Update History 📜
+
+<details>
+<summary>2026.12.15: Add 47 papers and 8 datasets or benchmarks, and link 6 earlier entries to their published versions</summary>
+
+**[Text Interpretation-Based Deciphering](#text-interpretation-based-deciphering)**
+
+- [Advancing Multimodal Large Language Models for Oracle Bone Inscription Interpretation via Grounded Chain-of-Thought](https://arxiv.org/abs/2612.07018)
+- [Evidence-grounded computational decipherment of undeciphered oracle bone characters with a training-free multi-evidence framework](https://www.nature.com/articles/s40494-026-03164-5)
+- [Beyond Single Character: Evaluating MLLMs for Sentence-Level Oracle Bone Inscription Understanding](https://link.springer.com/chapter/10.1007/978-981-92-7201-3_18)
+- [Applying Word Embedding Models to Oracle Bone Inscriptions: A Quantitative Exploratory Study of Semantic Networks and Shang Social Structure](https://doi.org/10.11159/jmids.2026.010)
+- [JieZi: A Large-Scale Expert-Audited Dataset and Benchmark for Ancient Chinese Character Exegesis](https://arxiv.org/abs/2608.11741)
+- [Construction of multimodal oracle bone semantic reasoning and knowledge graphs in archaeology under artificial intelligence technology](https://www.nature.com/articles/s41598-026-71440-2)
+- [Specializing Large Models for Oracle Bone Script Interpretation via Component-Grounded Multimodal Knowledge Augmentation](https://aclanthology.org/2026.acl-long.1626/)
+- [InteChar: A Unified Oracle Bone Character List for Ancient Chinese Language Modeling](https://ojs.aaai.org/index.php/AAAI/article/view/36981)
+
+**[Modern Chinese Alignment-Based Deciphering](#modern-chinese-alignment-based-deciphering)**
+
+- [FROD: Feature Matching Residual Denoising Oracle Bone Decipher](https://link.springer.com/chapter/10.1007/978-981-92-8116-9_17)
+- [Topo-Diff: a topology-guided diffusion model for oracle bone script transformation](https://www.sciengine.com/doi/10.3724/SP.J.1249.2026.05541)
+- [ACSE: An Ancient Character Semantic-Aware Embedding for Large Language Models](https://aclanthology.org/2026.findings-acl.437/)
+- [Decoding Ancient Oracle Bone Script via Generative Dictionary Retrieval](https://arxiv.org/abs/2604.09668)
+- [Human–computer collaborative approach to the decipherment of oracle bone inscriptions with generative adversarial networks](https://www.nature.com/articles/s40494-026-02509-4)
+- [Interactive Cross-Period Component Annotation for Oracle Bone Characters](https://ieeexplore.ieee.org/document/11508295)
+
+**[MLLM-Based Recognition](#mllm-based-recognition)**
+
+- [Ancient-Bench: A Comprehensive Multi-millennial, Multi-medium, and Multi-script Benchmark for Ancient Chinese Artifact Text Recognition](https://aclanthology.org/2026.findings-emnlp.1758/)
+- [Evidence-Grounded Oracle Bone Script Understanding: OBB Benchmark and OBS-PRTF Framework](https://link.springer.com/chapter/10.1007/978-981-92-3510-0_20)
+- [Structure–semantic dual-alignment benchmarking of large language model capability on ancient oracle bone inscriptions](https://www.nature.com/articles/s40494-026-02770-7)
+- [Explainable Oracle Bone Script Recognition via Multimodal Pictographic Reasoning](https://ojs.aaai.org/index.php/AAAI/article/view/41296)
+
+**[Deep Representation Learning-Based Recognition](#deep-representation-learning-based-recognition)**
+
+- [FADWConv: Frequency-Aware Dual-Gated Wavelet Convolution for Oracle Bone Inscription Detection](https://doi.org/10.21203/rs.3.rs-11845212/v1)
+- [Oracle Bone Script Recognition with Efficient Topo-Swin Transformer](https://www.bmva.org/bmvc/2026/proceedings/papers/paper_00832.html)
+- [Beyond aggregate metrics: diagnosing the long-tailed failure of oracle bone character detection and recognition](https://link.springer.com/article/10.1007/s44163-026-02210-2)
+- [Ancient oracle bone inscription detection and translation based on depthwise-conv dual-cascade attention YOLOv12](https://doi.org/10.1016/j.array.2026.101009)
+- [HCT-Net: A Hybrid CNN-Transformer Network for Robust Oracle Bone Script Recognition](https://link.springer.com/chapter/10.1007/978-3-032-31654-7_33)
+- [Improved YOLOv11n dual feature enhancement mechanism based oracle bone inscriptions recognition under noise, fracture and occlusion interference](https://doi.org/10.2139/ssrn.7118009)
+- [SGD-Det: Structure-guided oracle character detection in degraded rubbing images](https://link.springer.com/article/10.1007/s00530-026-02466-9)
+- [Leveraging progressive domain adaptation for unsupervised cross-domain oracle bone inscription recognition](https://www.nature.com/articles/s40494-026-02690-6)
+- [Oracle bone inscription detection model with frequency-domain attention fusion and multi-scale optimization](https://www.nature.com/articles/s40494-026-02751-w)
+- [Glyph graph isomorphism network for structure recognition of oracle bone inscription](https://doi.org/10.1016/j.eswa.2025.129519)
+
+**[OBI Preprocessing: Data Augmentation & Restoration & Generation](#obi-preprocessing-data-augmentation--restoration--generation)**
+
+- [Deep neural network based intelligent restoration and character recognition method for oracle bone fragments](https://link.springer.com/article/10.1007/s44163-026-02773-0)
+- [Lightweight Restoration of Oracle Bone Rubbing Images](https://doi.org/10.1109/access.2026.3745793)
+- [Denoising of oracle bone rubbing images via a residual network based on base-residual decomposition](https://www.nature.com/articles/s40494-026-02970-1)
+- [An interpretable parametric representation and open dataset for oracle bone script: adaptive Arc segmentation and SVG resource](https://www.nature.com/articles/s40494-026-02995-6)
+- [KFROG: Keypoint-based Font-free Representation and Rendering of Oracle Bone Inscription Glyphs](https://doi.org/10.1145/3813822.3813843)
+- [MSR-Net: a multi-scale skeleton restoration network for oracle bone inscription rubbing denoising](https://www.nature.com/articles/s40494-026-02719-w)
+- [Oracle bone image denoising via CM-UNet with convolutional multi-head attention for complex noise types](https://doi.org/10.1016/j.patcog.2025.112929)
+- [A Three-Stage Generative Adversarial Image Inpainting Framework for Broken-Stroke Restoration in Historical Rubbings: A Case Study on Oracle Bone Rubbings](https://doi.org/10.3390/app16094306)
+- [OBI designer: zero-shot oracle bone inscription artistic characters generation with multimodal style transfer](https://www.nature.com/articles/s40494-026-02417-7)
+- [Restoration of oracle bone inscriptions using a fast residual shrinkage denoising network with fractal gradient](https://www.nature.com/articles/s40494-026-02361-6)
+
+**[Deep Learning–Assisted Methods](#deep-learningassisted-methods)**
+
+- [FaSDiNet: An End-to-End Efficient Network for Oracle Bone Fragment Rejoining Driven by Full-Image Candidate Screening](https://doi.org/10.3390/app16147236)
+
+**[Supervised Deep Learning](#supervised-deep-learning)**
+
+- [GS-VDSN: A Graph-Structured Visual Dual-Stream Network for Long-Tailed Oracle Bone Character Recognition](https://link.springer.com/chapter/10.1007/978-981-92-7192-4_49)
+- [SPEAR: Stroke-Prior Encoding and Aggregation for Oracle Bone Inscription Image Retrieval](https://link.springer.com/chapter/10.1007/978-981-92-7738-4_25)
+- [Dual-branch segmentation of oracle bone drill chisel and its impact on group classification](https://www.nature.com/articles/s40494-026-03006-4)
+- [ROOTS: recognizing oracle bone inscriptions via an organized tree structure](https://www.nature.com/articles/s40494-026-02989-4)
+- [AWM: Augmentation, Weighting, and Mixture-of-Experts for Robust Oracle Bone Character Recognition under Long-Tailed Distributions](https://doi.org/10.3724/2096-7004.di.2026.2007)
+- [DDCL-Net: Fine-Grained Oracle Bone Script Classification for Embodied Assistive Perception](https://doi.org/10.3724/2096-7004.di.2026.0117)
+- [A deep learning method for image-based retrieval of oracle bone inscriptions literature](https://www.nature.com/articles/s40494-026-02573-w)
+
+**[Zero-Shot and Few-Shot Learning](#zero-shot-and-few-shot-learning)**
+
+- [Stroke and structure priors improve few-shot recognition of oracle bone inscriptions](https://www.nature.com/articles/s40494-026-02946-1)
+
+**[Datasets and benchmarks](#obi-dataset)**
+
+- [Recognition](#recognition) — [Chronicles-OCR](https://arxiv.org/abs/2605.11960), [Ancient-Bench](https://aclanthology.org/2026.findings-emnlp.1758/)
+- [Rejoining](#rejoining) — [OBR-Bench](https://doi.org/10.5281/zenodo.22689000)
+- [Decipherment](#decipherment) — [OB-Radix](https://aclanthology.org/2026.acl-long.1626/), [JieZi](https://arxiv.org/abs/2608.11741), [S-OBI](https://link.springer.com/chapter/10.1007/978-981-92-7201-3_18), [OBI-GCoT](https://arxiv.org/abs/2612.07018)
+- [Others](#others) — [oracle-bone-jgw-1203](https://www.nature.com/articles/s40494-026-02995-6)
+
+**Published versions of earlier entries**
+
+- [OBD-Finder](https://aclanthology.org/2026.emnlp-demos.23/), [PictOBI-20k](https://ieeexplore.ieee.org/document/11462601), [Glyph-driven fine-tuning](https://aclanthology.org/2026.acl-long.1043/), [PD-OBS](https://aclanthology.org/2026.findings-emnlp.1535/), [OracleAnalyser](https://ieeexplore.ieee.org/document/11790831), [OBIMD](https://www.nature.com/articles/s41597-026-06967-0)
+
+</details>
+
 - 2026.9.2: Add [Can Neural Networks Learn Visual Correspondence Between Pictographic Oracle Bone Scripts and Object Images?](https://www.sciencedirect.com/science/article/pii/S0957417426030848?via=ihub) to [Deep Representation Learning-Based Recognition](#deep-representation-learning-based-recognition)
 - 2026.9.1: Add [Decipherment of Oracle Bone Inscription via Component Deconstruction and Alignment](https://link.springer.com/chapter/10.1007/978-3-032-36023-6_28) to [Modern Chinese Alignment-Based Deciphering](#modern-chinese-alignment-based-deciphering)
 - 2026.9.1: Add [Evolution-Guided Diffusion for Oracle Bone Script Decipherment](https://link.springer.com/chapter/10.1007/978-3-032-36023-6_39) to [Modern Chinese Alignment-Based Deciphering](#modern-chinese-alignment-based-deciphering)
@@ -56,6 +144,7 @@ year={2026}
 
 ## Table of Contents
 - [Oracle Bone Inscriptions Information Processing: A Comprehensive Survey](#oracle-bone-inscriptions-information-processing-a-comprehensive-survey)
+  - [Update History](#update-history-)
   - [Contributions](#contributions)
   - [Citation](#citation)
   - [Table of Contents](#table-of-contents)
@@ -66,11 +155,12 @@ year={2026}
     - [Classification and Retrieval](#classification-and-retrieval)
     - [Decipherment](#decipherment)
     - [Others](#others)
-  - [Paper Index (Task-oriented)](#paper-index-task-oriented)
-    - [OBI Preprocessing: Data Augmentation \& Restoration](#obi-preprocessing-data-augmentation--restoration)
+  - [Paper Index (Task-oriented, Chronological)](#paper-index-task-oriented-chronological)
+    - [OBI Preprocessing: Data Augmentation \& Restoration \& Generation](#obi-preprocessing-data-augmentation--restoration--generation)
     - [OBI Recognition](#obi-recognition)
       - [Traditional Pattern Recognition](#traditional-pattern-recognition)
       - [Deep Representation Learning-Based Recognition](#deep-representation-learning-based-recognition)
+      - [MLLM-Based Recognition](#mllm-based-recognition)
     - [OBI Rejoining](#obi-rejoining)
       - [Contour Matching-Based Methods](#contour-matching-based-methods)
       - [Deep Learning–Assisted Methods](#deep-learningassisted-methods)
@@ -121,6 +211,8 @@ year={2026}
 |     OracleBone-8000     | [AI-Powered Oracle Bone Inscriptions Recognition and Fragments Rejoining](https://www.ijcai.org/proceedings/2020/779) | *N/A* |
 |         ACCID          | [Toward Zero-shot Character Recognition: A Gold Standard Dataset with Radical-level Annotations](https://arxiv.org/abs/2308.00655) | *N/A* |
 |          O2BR          | [OBI-Bench: Can LMMs Aid in Study of Ancient Script on Oracle Bones?](https://arxiv.org/abs/2412.01175) | [Github](https://github.com/zijianchen98/OBI-Bench) |
+| Chronicles-OCR | [Chronicles-OCR: A Cross-Temporal Perception Benchmark for the Evolutionary Trajectory of Chinese Characters](https://arxiv.org/abs/2605.11960) | [Hugging Face](https://huggingface.co/datasets/VirtualLUO/Chronicles-OCR) |
+| Ancient-Bench | [Ancient-Bench: A Comprehensive Multi-millennial, Multi-medium, and Multi-script Benchmark for Ancient Chinese Artifact Text Recognition](https://aclanthology.org/2026.findings-emnlp.1758/) | [Hugging Face](https://huggingface.co/datasets/hiuyi/Ancient-Bench) |
 
 
 ### Rejoining
@@ -131,6 +223,7 @@ year={2026}
 |   OBI-rejoin   | [OBI-Bench: Can LMMs Aid in Study of Ancient Script on Oracle Bones?](https://arxiv.org/abs/2412.01175) | [Github](https://github.com/zijianchen98/OBI-Bench) |
 |      OBFI      | [Deep Rejoining Model and Dataset of Oracle Bone Fragment Images](https://www.nature.com/articles/s40494-025-01651-9) | *N/A* |
 |    OBID-ACR (2026)    |[A multi-modal dataset and method for bone-level association prediction in oracle bone inscriptions](https://www.nature.com/articles/s40494-025-02282-w) | [Github](https://github.com/Borisfwyy/SGBSAP) |
+| OBR-Bench | [OBR-Bench: an open retrieval benchmark for oracle bone fragment rejoining](https://doi.org/10.5281/zenodo.22689000) | [Build scripts (Zenodo)](https://zenodo.org/records/22689001) |
 
 ### Classification and Retrieval
 
@@ -163,16 +256,21 @@ year={2026}
 |     ACCP     | [Puzzle Pieces Picker: Deciphering Ancient Chinese Characters with Radical Reconstruction](https://arxiv.org/abs/2406.03019) | [Github](https://github.com/Pengjie-W/Puzzle-Pieces-Picker) |
 |     OracleSem      | [OracleSage: Towards Unified Visual-Linguistic Understanding of Oracle Bone Scripts through Cross-Modal Knowledge Fusion](https://arxiv.org/abs/2411.17837) | *N/A* |
 |      GEVOBC      | [A Graph-based Evolutionary Dataset for Oracle Bone Characters from Inscriptions to Modern Chinese Scripts](https://www.nature.com/articles/s40494-025-01951-0) | [Github](https://github.com/BrisksHan/GBEDOBC) |
-|      PD-OBS       | [Interpretable Oracle Bone Script Decipherment through Radical and Pictographic Analysis with LVLMs](https://arxiv.org/abs/2508.10113) | [Github](https://github.com/PKXX1943/PD-OBS) |
-|   PictOBI-20k    | [PictOBI-20k: Unveiling Large Multimodal Models in Visual Decipherment for Pictographic Oracle Bone Characters](https://arxiv.org/abs/2509.05773) | [Github](https://github.com/OBI-Future/PictOBI-20k) |
+|      PD-OBS       | [Interpretable Oracle Bone Script Decipherment via Progressive Glyph Analysis with LVLMs](https://aclanthology.org/2026.findings-emnlp.1535/) | [Github](https://github.com/PKXX1943/PD-OBS) |
+|   PictOBI-20k    | [PictOBI-20k: Unveiling Large Multimodal Models in Visual Decipherment for Pictographic Oracle Bone Characters](https://ieeexplore.ieee.org/document/11462601) | [Github](https://github.com/OBI-Future/PictOBI-20k) |
+| OB-Radix | [Specializing Large Models for Oracle Bone Script Interpretation via Component-Grounded Multimodal Knowledge Augmentation](https://aclanthology.org/2026.acl-long.1626/) | [Hugging Face](https://huggingface.co/datasets/6zjn6/OB-Radix) |
+| JieZi | [JieZi: A Large-Scale Expert-Audited Dataset and Benchmark for Ancient Chinese Character Exegesis](https://arxiv.org/abs/2608.11741) | [Hugging Face](https://huggingface.co/datasets/Ran0/JieZi) |
+| S-OBI | [Beyond Single Character: Evaluating MLLMs for Sentence-Level Oracle Bone Inscription Understanding](https://link.springer.com/chapter/10.1007/978-981-92-7201-3_18) | [GitHub](https://github.com/OBI-Future/S-OBI) |
+| OBI-GCoT | [Advancing Multimodal Large Language Models for Oracle Bone Inscription Interpretation via Grounded Chain-of-Thought](https://arxiv.org/abs/2612.07018) | [GitHub](https://github.com/OBI-Future/OBI-GCoT) |
 
 ### Others
 |     Dataset      |                             Paper                              |                        Project Page                         |
 | :--------------: | :-------------------------------------------------------------: | :----------------------------------------------------------: |
 |       RCRN       | [RCRN: Real-world Character Image Restoration Network via Skeleton Extraction](https://dl.acm.org/doi/10.1145/3503161.3548344) | [Github](https://github.com/daqians/Noisy-character-image-benchmark) |
-|      OBIMD       | [Oracle Bone Inscriptions Multi-modal Dataset](https://arxiv.org/abs/2407.03900) | [Hugging Face](https://huggingface.co/datasets/KLOBIP/OBIMD) |
+|      OBIMD       | [OBIMD: A Multi-modal Dataset for Contextual Interpretation of Oracle Bone Inscriptions](https://www.nature.com/articles/s41597-026-06967-0) | [Hugging Face](https://huggingface.co/datasets/KLOBIP/OBIMD) |
 |     RMOBS      | [OracleFusion: Assisting the Decipherment of Oracle Bone Script with Structurally Constrained Semantic Typography](https://arxiv.org/abs/2506.21101) | *N/A* |
 |    Oracle-P15k   | [Mitigating Long-tail Distribution in Oracle Bone Inscriptions: Dataset, Model, and Benchmark](https://dl.acm.org/doi/10.1145/3746027.3755067) | [Github](https://github.com/OBI-Future/Oracle-P15K) |
+| oracle-bone-jgw-1203 | [An interpretable parametric representation and open dataset for oracle bone script: adaptive Arc segmentation and SVG resource](https://www.nature.com/articles/s40494-026-02995-6) | [GitHub](https://github.com/aylqs2025/oracle-bone-jgw-1203) |
 
 ## Paper Index (Task-oriented, Chronological)
 This section provides a task-oriented index of **OBI Processing Tasks and Approaches** papers, aligned with the task taxonomy used in this survey (Section 4 of our [paper](https://www.authorea.com/users/1009838/articles/1369823-oracle-bone-inscriptions-information-processing-a-comprehensive-survey)).
@@ -191,8 +289,18 @@ This section provides a task-oriented index of **OBI Processing Tasks and Approa
 | [Orpaint: A Zero-shot Inpainting Model for Oracle Bone Inscription Rubbings with Visual Mamba Block](https://link.springer.com/article/10.1007/s11432-024-4493-4) | SCIS 2025 | Diffusion-based inpainting |
 | [Multi-modal Ancient Scripts Recognition via Deep Learning with Data Homogenization and Augmentation](https://www.nature.com/articles/s40494-025-02095-x) | npj Heritage Science 2025 | Cross-modal data homogenization |
 | [Generating Oracle Bone Inscriptions Based on the Structure-aware Diffusion Model](https://www.nature.com/articles/s40494-025-02000-6) | npj Heritage Science 2025 | Structure-aware diffusion |
+| [Restoration of oracle bone inscriptions using a fast residual shrinkage denoising network with fractal gradient](https://www.nature.com/articles/s40494-026-02361-6) | npj Heritage Science 2026 | Residual shrinkage and fractal gradients for denoising |
+| [OBI designer: zero-shot oracle bone inscription artistic characters generation with multimodal style transfer](https://www.nature.com/articles/s40494-026-02417-7) | npj Heritage Science 2026 | Zero-shot artistic glyph generation via style transfer |
+| [A Three-Stage Generative Adversarial Image Inpainting Framework for Broken-Stroke Restoration in Historical Rubbings: A Case Study on Oracle Bone Rubbings](https://doi.org/10.3390/app16094306) | Applied Sciences 2026 | Three-stage GAN inpainting for broken strokes |
 | [Diff-Oracle: Learning Styles and Contents to Augment Realistic Oracle Characters in Diffusion Model](https://dl.acm.org/doi/abs/10.1145/3806389)|ACM TOMM 2026|Diffusion, style encoding|
 |[Detecting unknown and classifying known oracle bone characters via novel data augmentation](https://www.nature.com/articles/s40494-026-02678-2)|npj Heritage Science 2026|Dynamic gridMask, data augmentation, OOD detection|
+| [Oracle bone image denoising via CM-UNet with convolutional multi-head attention for complex noise types](https://doi.org/10.1016/j.patcog.2025.112929) | Pattern Recognition 2026 | Convolutional multi-head attention for mixed noise |
+| [MSR-Net: a multi-scale skeleton restoration network for oracle bone inscription rubbing denoising](https://www.nature.com/articles/s40494-026-02719-w) | npj Heritage Science 2026 | Multi-scale skeleton recovery in noisy rubbings |
+| [KFROG: Keypoint-based Font-free Representation and Rendering of Oracle Bone Inscription Glyphs](https://doi.org/10.1145/3813822.3813843) | CIBDA 2026 | Keypoint-based glyph representation and rendering |
+| [An interpretable parametric representation and open dataset for oracle bone script: adaptive Arc segmentation and SVG resource](https://www.nature.com/articles/s40494-026-02995-6) | npj Heritage Science 2026 | Adaptive arc segmentation and vectorization of 1,203 glyphs |
+| [Denoising of oracle bone rubbing images via a residual network based on base-residual decomposition](https://www.nature.com/articles/s40494-026-02970-1) | npj Heritage Science 2026 | Separate modeling of base and residual image components |
+| [Lightweight Restoration of Oracle Bone Rubbing Images](https://doi.org/10.1109/access.2026.3745793) | IEEE Access 2026 | Lightweight super-resolution and connected-component filtering |
+| [Deep neural network based intelligent restoration and character recognition method for oracle bone fragments](https://link.springer.com/article/10.1007/s44163-026-02773-0) | Discover Artificial Intelligence 2026 | Attention-based fragment restoration and character recognition |
 
 ### OBI Recognition
 
@@ -218,15 +326,29 @@ This section provides a task-oriented index of **OBI Processing Tasks and Approa
 | [Detecting Oracle Bone Inscriptions via Pseudo-category Labels](https://www.nature.com/articles/s40494-024-01221-5) | Heritage Science 2024 | Pseudo-label supervision, structural prior |
 | [FDW-YOLO: An Improved YOLOv12 for Oracle Bone Inscriptions Detection](https://link.springer.com/chapter/10.1007/978-981-95-4378-6_18) | ICONIP 2025 | Feature diffusion pyramid, mixed convolution |
 | [Clustering-based Feature Representation Learning for Oracle Bone Inscriptions Detection](https://www.nature.com/articles/s40494-025-01850-4) | npj Heritage Science 2025 | Clustering-based representation learning |
+| [Glyph graph isomorphism network for structure recognition of oracle bone inscription](https://doi.org/10.1016/j.eswa.2025.129519) | Expert Systems with Applications 2026 | Graph isomorphism networks for glyph structure recognition |
 |[Prism-OBI: a novel framework for oracle bone inscription recognition via visual perception and feature decoupling](https://www.nature.com/articles/s40494-026-02493-9)|npj Heritage Science 2026|Semantic classification, isolating strokes|
 |[OracleDet: structure-guided and spatial-frequency aware detection of oracle bone inscriptions in complex heritage scenes](https://www.nature.com/articles/s40494-026-02621-5)|npj Heritage Science 2026|Structure-guided, spatial-frequency aware|
+| [Leveraging progressive domain adaptation for unsupervised cross-domain oracle bone inscription recognition](https://www.nature.com/articles/s40494-026-02690-6) | npj Heritage Science 2026 | Unsupervised domain adaptation for character recognition |
+| [Oracle bone inscription detection model with frequency-domain attention fusion and multi-scale optimization](https://www.nature.com/articles/s40494-026-02751-w) | npj Heritage Science 2026 | Frequency-domain attention and multi-scale detection |
+| [SGD-Det: Structure-guided oracle character detection in degraded rubbing images](https://link.springer.com/article/10.1007/s00530-026-02466-9) | Multimedia Systems 2026 | Glyph structure priors for detection in degraded rubbings |
+| [Improved YOLOv11n dual feature enhancement mechanism based oracle bone inscriptions recognition under noise, fracture and occlusion interference](https://doi.org/10.2139/ssrn.7118009) | SSRN preprint 2026 | Attention and dynamic snake convolution for damaged strokes |
+| [HCT-Net: A Hybrid CNN-Transformer Network for Robust Oracle Bone Script Recognition](https://link.springer.com/chapter/10.1007/978-3-032-31654-7_33) | ICPR 2026 | Gated fusion of CNN features and frequency-aware Transformers |
+| [Ancient oracle bone inscription detection and translation based on depthwise-conv dual-cascade attention YOLOv12](https://doi.org/10.1016/j.array.2026.101009) | Array 2026 | YOLOv12 with depthwise convolution and dual-cascade attention |
 |[Can Neural Networks Learn Visual Correspondence Between Pictographic Oracle Bone Scripts and Object Images?](https://www.sciencedirect.com/science/article/pii/S0957417426030848?via=ihub)|Expert Systems with Applications 2026|category-level cross-domain, pictographic OBS|
+| [Beyond aggregate metrics: diagnosing the long-tailed failure of oracle bone character detection and recognition](https://link.springer.com/article/10.1007/s44163-026-02210-2) | Discover Artificial Intelligence 2026 | Frequency-stratified evaluation of detection and recognition on OBIMD |
+| [Oracle Bone Script Recognition with Efficient Topo-Swin Transformer](https://www.bmva.org/bmvc/2026/proceedings/papers/paper_00832.html) | BMVC 2026 | Adaptive attention windows and structural prototypes for glyph recognition |
+| [FADWConv: Frequency-Aware Dual-Gated Wavelet Convolution for Oracle Bone Inscription Detection](https://doi.org/10.21203/rs.3.rs-11845212/v1) | Research Square preprint 2026 | Spatial and wavelet gating to distinguish strokes from cracks |
 
 
 #### MLLM-Based Recognition
 | Paper | Venue & Year | Focus |
 | :---: | :----------: | :---- |
+| [Explainable Oracle Bone Script Recognition via Multimodal Pictographic Reasoning](https://ojs.aaai.org/index.php/AAAI/article/view/41296) | AAAI 2026 ([arXiv](https://arxiv.org/abs/2612.01735)) | OracleVis and OBS-VM for recognition with pictographic explanations |
 |[Chronicles-OCR: A Cross-Temporal Perception Benchmark for the Evolutionary Trajectory of Chinese Characters](https://arxiv.org/abs/2605.11960)|arxiv 2026.05|Cross-period character spotting, archaic character recognition, MLLM|
+| [Structure–semantic dual-alignment benchmarking of large language model capability on ancient oracle bone inscriptions](https://www.nature.com/articles/s40494-026-02770-7) | npj Heritage Science 2026 | DAOCR-Bench for structural perception and semantic grounding |
+| [Evidence-Grounded Oracle Bone Script Understanding: OBB Benchmark and OBS-PRTF Framework](https://link.springer.com/chapter/10.1007/978-981-92-3510-0_20) | ICIC 2026 | Evidence-based script understanding with OBB and OBS-PRTF |
+| [Ancient-Bench: A Comprehensive Multi-millennial, Multi-medium, and Multi-script Benchmark for Ancient Chinese Artifact Text Recognition](https://aclanthology.org/2026.findings-emnlp.1758/) | Findings of EMNLP 2026 | Multi-script OCR evaluation including oracle bone images |
 
 
 ### OBI Rejoining
@@ -247,8 +369,9 @@ This section provides a task-oriented index of **OBI Processing Tasks and Approa
 | [Data-driven Oracle Bone Rejoining: A Dataset and Practical Self-supervised Learning Scheme](https://dl.acm.org/doi/10.1145/3534678.3539050) | KDD 2022 | Self-supervised learning, dataset-driven |
 | [Internal Similarity Network for Rejoining Oracle Bone Fragment Images](https://www.mdpi.com/2073-8994/14/7/1464) | Symmetry 2022 | Internal similarity pooling network |
 | [SFF-Siam: A New Oracle Bone Rejoining Method Based on Siamese Network](https://ieeexplore.ieee.org/document/10153461) | IEEE CG&A 2023 | Siamese network with similarity feature fusion |
-| [OBD-Finder: Explainable Coarse-to-Fine Text-Centric Oracle Bone Duplicates Discovery](https://arxiv.org/abs/2505.03836) | arXiv 2025 | Duplicate discovery, coarse-to-fine matching |
 | [A multi-modal dataset and method for bone-level association prediction in oracle bone inscriptions](https://www.nature.com/articles/s40494-025-02282-w) |npj heritage science 2026|multi-modal deep learning method|
+| [FaSDiNet: An End-to-End Efficient Network for Oracle Bone Fragment Rejoining Driven by Full-Image Candidate Screening](https://doi.org/10.3390/app16147236) | Applied Sciences 2026 | Full-image candidate screening for fragment rejoining |
+| [Explainable Coarse-to-Fine Ancient Manuscript Duplicates Discovery](https://aclanthology.org/2026.emnlp-demos.23/) | EMNLP System Demonstrations 2026 | OBD-Finder for keypoint matching and character-based duplicate retrieval |
 
 
 ### OBI Classification and Retrieval
@@ -267,7 +390,14 @@ This section provides a task-oriented index of **OBI Processing Tasks and Approa
 | [OraclePoints: A Hybrid Neural Representation for Oracle Character](https://dl.acm.org/doi/10.1145/3581783.3612534) | ACM MM 2023 | Image–point hybrid representation |
 | [Oracle Bone Inscription Image Retrieval Based on Improved ResNet Network](https://link.springer.com/chapter/10.1007/978-3-031-78305-0_4) | ICPR 2024 | Siamese-style metric learning |
 | [A Cross-Font Image Retrieval Network for Recognizing Undeciphered Oracle Bone Inscriptions](https://link.springer.com/chapter/10.1007/978-981-96-9794-6_17) | ICIC 2025 | Cross-font retrieval |
+| [A deep learning method for image-based retrieval of oracle bone inscriptions literature](https://www.nature.com/articles/s40494-026-02573-w) | npj Heritage Science 2026 | Image retrieval from OBI publications using a vector database |
 |[Stroke-Based Perception: Discover Novel Oracle Characters](https://ieeexplore.ieee.org/abstract/document/11482847/)|IEEE TMM 2026|Semi-Supervised, Category Discovery|
+| [DDCL-Net: Fine-Grained Oracle Bone Script Classification for Embodied Assistive Perception](https://doi.org/10.3724/2096-7004.di.2026.0117) | Data Intelligence 2026 | Fine-grained script classification for assistive perception |
+| [AWM: Augmentation, Weighting, and Mixture-of-Experts for Robust Oracle Bone Character Recognition under Long-Tailed Distributions](https://doi.org/10.3724/2096-7004.di.2026.2007) | Data Intelligence 2026 | Augmentation, reweighting and mixture of experts for rare classes |
+| [ROOTS: recognizing oracle bone inscriptions via an organized tree structure](https://www.nature.com/articles/s40494-026-02989-4) | npj Heritage Science 2026 | Hierarchical classification of visually similar and long-tailed glyphs |
+| [Dual-branch segmentation of oracle bone drill chisel and its impact on group classification](https://www.nature.com/articles/s40494-026-03006-4) | npj Heritage Science 2026 | Drill and chisel mark segmentation for oracle bone group classification |
+| [SPEAR: Stroke-Prior Encoding and Aggregation for Oracle Bone Inscription Image Retrieval](https://link.springer.com/chapter/10.1007/978-981-92-7738-4_25) | ADMA 2026 | Stroke priors for inscription image retrieval |
+| [GS-VDSN: A Graph-Structured Visual Dual-Stream Network for Long-Tailed Oracle Bone Character Recognition](https://link.springer.com/chapter/10.1007/978-981-92-7192-4_49) | ICIG 2026 | Fusion of visual texture and skeleton graphs for rare characters |
 
 #### Zero-Shot and Few-Shot Learning
 
@@ -279,6 +409,7 @@ This section provides a task-oriented index of **OBI Processing Tasks and Approa
 | [OracleGCD: Generalized Category Discovery for Oracle Bone Scripts](https://link.springer.com/chapter/10.1007/978-3-032-04624-6_27) | ICDAR 2025 | Generalized category discovery |
 | [Ora-NSC: A Novel Semi-supervised Approach for Oracle Bone Fragment Classification with Imbalanced Classes](https://dl.acm.org/doi/10.1145/3743093.3770992) | ACM MM Asia 2025 | Semi-supervised learning |
 | [OBI-CMF: Self-supervised Learning with Contrastive Masked Frequency Modeling for Oracle Bone Inscription Recognition](https://www.nature.com/articles/s40494-025-01644-8) | npj Heritage Science 2025 | Self-supervised contrastive learning |
+| [Stroke and structure priors improve few-shot recognition of oracle bone inscriptions](https://www.nature.com/articles/s40494-026-02946-1) | npj Heritage Science 2026 | Class-disjoint few-shot recognition with stroke and structure priors |
 
 #### Cross-Modal Learning
 
@@ -302,9 +433,15 @@ This section provides a task-oriented index of **OBI Processing Tasks and Approa
 | [A Cross-Font Image Retrieval Network for Recognizing Undeciphered Oracle Bone Inscriptions](https://link.springer.com/chapter/10.1007/978-981-96-9794-6_17) | ICIC 2025 | Historical font intermediaries for alignment |
 | [A Graph-Based Evolutionary Dataset for Oracle Bone Characters](https://www.nature.com/articles/s40494-025-01951-0) | npj Heritage Science 2025 | Graph representations for oracle–modern character evolution |
 | [A Text–Image Dual Conditional Stable Diffusion Model for Oracle Bone Inscription Decipherment](https://www.nature.com/articles/s40494-025-02019-9) | npj Heritage Science 2025 | Dual-condition diffusion with visual–semantic alignment |
-|[Enhancing Multimodal Large Language Models for Ancient Chinese Character Evolution Analysis via Glyph-Driven Fine-Tuning](https://arxiv.org/pdf/2604.11299)]|arxiv 2026|Character Evolution Analysis, Glyph-Driven, MLLM|
+| [Interactive Cross-Period Component Annotation for Oracle Bone Characters](https://ieeexplore.ieee.org/document/11508295) | IEVC 2026 | Interactive component annotation across historical scripts |
+| [Human–computer collaborative approach to the decipherment of oracle bone inscriptions with generative adversarial networks](https://www.nature.com/articles/s40494-026-02509-4) | npj Heritage Science 2026 | Human evaluation of GAN-generated modern glyphs |
+| [Decoding Ancient Oracle Bone Script via Generative Dictionary Retrieval](https://arxiv.org/abs/2604.09668) | arXiv 2026 | Retrieval of modern candidates from a synthetic oracle script dictionary |
+| [Enhancing Multimodal Large Language Models for Ancient Chinese Character Evolution Analysis via Glyph-Driven Fine-Tuning](https://aclanthology.org/2026.acl-long.1043/) | ACL 2026 | Glyph-driven fine-tuning for character evolution analysis |
+| [ACSE: An Ancient Character Semantic-Aware Embedding for Large Language Models](https://aclanthology.org/2026.findings-acl.437/) | Findings of ACL 2026 | Mapping ancient glyphs and lexical features into modern Chinese semantic space |
 |[Evolution-Guided Diffusion for Oracle Bone Script Decipherment](https://link.springer.com/chapter/10.1007/978-3-032-36023-6_39)|ICDAR 2026|Evolution-Guided Diffusion|
-[Decipherment of Oracle Bone Inscription via Component Deconstruction and Alignment](https://link.springer.com/chapter/10.1007/978-3-032-36023-6_28)|ICDAR 2026|OBI-to-modern glyph translation, Diffusion|
+| [Decipherment of Oracle Bone Inscription via Component Deconstruction and Alignment](https://link.springer.com/chapter/10.1007/978-3-032-36023-6_28)|ICDAR 2026|OBI-to-modern glyph translation, Diffusion|
+| [Topo-Diff: a topology-guided diffusion model for oracle bone script transformation](https://www.sciengine.com/doi/10.3724/SP.J.1249.2026.05541) | Journal of Shenzhen University (Science and Engineering) 2026 | Topology-guided diffusion for modern glyph generation |
+| [FROD: Feature Matching Residual Denoising Oracle Bone Decipher](https://link.springer.com/chapter/10.1007/978-981-92-8116-9_17) | ICONIP 2026 | Feature matching and residual denoising for cross-era glyph translation |
 
 #### Visual Content Alignment-Based Deciphering
 
@@ -313,7 +450,7 @@ This section provides a task-oriented index of **OBI Processing Tasks and Approa
 | [Making Visual Sense of Oracle Bones for You and Me](https://openaccess.thecvf.com/content/CVPR2024/html/Qiao_Making_Visual_Sense_of_Oracle_Bones_for_You_and_Me_CVPR_2024_paper.html) | CVPR 2024 | Human study on visual grounding of oracle glyphs |
 | [V-Oracle: Making Progressive Reasoning in Deciphering Oracle Bones](https://aclanthology.org/2025.acl-long.986/) | ACL 2025 | VQA-based progressive visual reasoning |
 | [OracleFusion: Assisting the Decipherment of Oracle Bone Script with Structurally Constrained Semantic Typography](https://openaccess.thecvf.com/content/ICCV2025/papers/Li_OracleFusion_Assisting_the_Decipherment_of_Oracle_Bone_Script_with_Structurally_ICCV_2025_paper.pdf) | ICCV 2025 | LMM-based visual alignment with structure constraints |
-| [PictOBI-20k: Unveiling Large Multimodal Models in Visual Decipherment](https://arxiv.org/abs/2509.05773) | arXiv 2025 | Visual perception benchmark for pictographic OBI |
+| [PictOBI-20k: Unveiling Large Multimodal Models in Visual Decipherment for Pictographic Oracle Bone Characters](https://ieeexplore.ieee.org/document/11462601) | ICASSP 2026 | Visual perception benchmark for pictographic OBI |
 
 #### Text Interpretation-Based Deciphering
 
@@ -321,10 +458,18 @@ This section provides a task-oriented index of **OBI Processing Tasks and Approa
 | :---: | :----------: | :---- |
 | [OracleSage: Towards Unified Visual-Linguistic Understanding of Oracle Bone Scripts](https://arxiv.org/abs/2411.17837) | arXiv 2024 | Cross-modal reasoning with knowledge fusion |
 | [OBI-Bench: Can LMMs Aid in Study of Ancient Script on Oracle Bones?](https://arxiv.org/abs/2412.01175) | ICLR 2025 | Systematic evaluation of LMM-based oracle interpretation |
-| [Interpretable Oracle Bone Script Decipherment through Radical and Pictographic Analysis with LVLMs](https://arxiv.org/abs/2508.10113) | arXiv 2025 | LVLM-based interpretable decipherment |
 | [OracleAgent: A Multimodal Reasoning Agent for Oracle Bone Script Research](https://arxiv.org/abs/2510.26114) | arXiv 2025 | Agentic system for structured oracle interpretation |
+| [InteChar: A Unified Oracle Bone Character List for Ancient Chinese Language Modeling](https://ojs.aaai.org/index.php/AAAI/article/view/36981) | AAAI 2026 ([arXiv](https://arxiv.org/abs/2508.15791)) | Unified character encoding and the OracleCS corpus for language modeling |
 |[Deciphering oracle bone characters: Pictographic captioning and reasoning for morphological recognition](https://www.sciencedirect.com/science/article/pii/S0306457326002396)|Information Processing & Management 2026|Pictographic captioning and reasoning, LMM|
+|[AlphaOracle: Oracle bone script decipherment via human-workflow-inspired deep learning](https://www.cell.com/the-innovation/fulltext/S2666-6758(26)00209-2)|The Innovation 2026|Diachronic modeling, human-workflow-inspired|
+| [Specializing Large Models for Oracle Bone Script Interpretation via Component-Grounded Multimodal Knowledge Augmentation](https://aclanthology.org/2026.acl-long.1626/) | ACL 2026 | Component grounding and knowledge graph retrieval with OB-Radix |
+| [OracleAnalyser: Analysing Implicit Semantics of Oracle Bone Scripts through MLLMs with Post-training](https://ieeexplore.ieee.org/document/11790831) | ICME 2026 | Post-training with reasoning data and preference optimization |
 |[A multi-task multimodal reasoning framework for oracle bone character interpretation](https://www.sciengine.com/SSI/doi/10.1360/SSI-2025-0551)|SCIENTIA SINICA Informationis (中国科学：信息科学) 2026|Semantic interpretation, pretraining corpus, multi-task multimodal reasoning|
-|[AlphaOracle: Oracle bone script decipherment via human-workflow-inspired deep learning](https://www.cell.com/the-innovation/fulltext/S2666-6758(26)00209-2)|The Innovation|Diachronic modeling, human-workflow-inspired|
-|[OracleAnalyser: Analysing Implicit Semantics of Oracle Bone Scripts through MLLMs with Post-training](https://arxiv.org/abs/2606.25906)|arxiv 2026|oracle bone reasoning and preference datasets, oracle bone analysis, stable focal preference optimization|
+| [Construction of multimodal oracle bone semantic reasoning and knowledge graphs in archaeology under artificial intelligence technology](https://www.nature.com/articles/s41598-026-71440-2) | Scientific Reports 2026 | Linking glyphs, transcriptions and archaeological evidence in a knowledge graph |
+| [JieZi: A Large-Scale Expert-Audited Dataset and Benchmark for Ancient Chinese Character Exegesis](https://arxiv.org/abs/2608.11741) | ACM MM 2026 | Expert-audited evaluation of character interpretation across scripts |
+| [Applying Word Embedding Models to Oracle Bone Inscriptions: A Quantitative Exploratory Study of Semantic Networks and Shang Social Structure](https://doi.org/10.11159/jmids.2026.010) | Journal of Machine Intelligence and Data Science 2026 | Word embeddings for semantic networks in Shang inscriptions |
+| [Beyond Single Character: Evaluating MLLMs for Sentence-Level Oracle Bone Inscription Understanding](https://link.springer.com/chapter/10.1007/978-981-92-7201-3_18) | ICIG 2026 | S-OBI for sentence-level matching, slot extraction and contextual reasoning |
+| [Interpretable Oracle Bone Script Decipherment via Progressive Glyph Analysis with LVLMs](https://aclanthology.org/2026.findings-emnlp.1535/) | Findings of EMNLP 2026 | PD-OBS for progressive radical and pictographic analysis |
+| [Advancing Multimodal Large Language Models for Oracle Bone Inscription Interpretation via Grounded Chain-of-Thought](https://arxiv.org/abs/2612.07018) | arXiv 2026 (accepted at AAAI 2027) | OBI-GCoT and OBIVR for grounded reasoning over character regions and reading order |
+| [Evidence-grounded computational decipherment of undeciphered oracle bone characters with a training-free multi-evidence framework](https://www.nature.com/articles/s40494-026-03164-5) | npj Heritage Science 2026 | Combining visual retrieval with structural, contextual and phonological evidence |
 
